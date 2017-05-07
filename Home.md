@@ -1,5 +1,5 @@
-6.4.2017<br>
-Fyrst lærðum við spilið og síðan byrjuðum við á Klasasafninu, aðal síðann á klasasafninu var tilbúinn.
-
-25.4.2017<br>
-Hilmar Setti upp Klasasafnið fyrir Hrútaspilið.
+6.Apríl: Fyrst lærðum við spilið og síðan byrjuðum við á Klasasafninu, aðal síðann á klasasafninu var tilbúinn.<br>
+25.Apríl: Hilmar Setti upp Klasasafnið fyrir Hrútaspilið. Elas Gerði Útskriftina<br>
+27.Apríl: Löguðum Villur og bjuggum til spilin fyrir Hrútaspilið<br>
+2.Maí: Bjuggum til klasan Stóðhestaspilið<br>
+4.Maí: Gerðum Stóðhestaspilin og Outputtið.

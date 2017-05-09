@@ -2,5 +2,5 @@
 25.Apríl: Hilmar Setti upp Klasasafnið fyrir Hrútaspilið. Elas Gerði Útskriftina<br>
 27.Apríl: Löguðum Villur og bjuggum til spilin fyrir Hrútaspilið<br>
 2.Maí: Bjuggum til klasan Stóðhestaspilið<br>
-4.Maí: Gerðum Stóðhestaspilin og Outputtið.
+4.Maí: Gerðum Stóðhestaspilin og Outputtið.<br>
 9.Maí: Lagaði jafntefli og commentaði outputtið

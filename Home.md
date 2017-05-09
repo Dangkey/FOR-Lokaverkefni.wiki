@@ -3,3 +3,4 @@
 27.Apríl: Löguðum Villur og bjuggum til spilin fyrir Hrútaspilið<br>
 2.Maí: Bjuggum til klasan Stóðhestaspilið<br>
 4.Maí: Gerðum Stóðhestaspilin og Outputtið.
+9.Maí: Lagaði jafntefli og commentaði outputtið
